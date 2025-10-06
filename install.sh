@@ -4,7 +4,7 @@ sudo apt-get update
 sudo apt install build-essential binutils  gcc libpcre3-dev libssl-dev zlib1g-dev libperl-dev -y
 
 cd /tmp/
-wget https://nginx.org/download/nginx-1.25.4.tar.gz && tar xzvf nginx-1.25.4.tar.gz 
+wget https://nginx.org/download/nginx-1.28.0.tar.gz && tar xzvf nginx-1.25.4.tar.gz 
 cd nginx-1.25.4
 
 
